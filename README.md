@@ -10,6 +10,9 @@ A collection of personal, open-source projects exploring 3D-printed air filtrati
 
 A compact, 3D-printed odor extraction system designed to reduce unpleasant odors around a cat litter box. Uses activated carbon filtration and a microcontroller-controlled fan to automate extraction based on detected activity.
 
+<img width="1920" height="1280" alt="image" src="https://github.com/user-attachments/assets/b84ce50e-8abc-4811-af95-f851c1a3aca9" />
+
+
 ### Goals
 - Compact and modular design
 - Automated odor extraction
