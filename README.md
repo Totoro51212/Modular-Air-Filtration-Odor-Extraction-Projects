@@ -35,9 +35,16 @@ A compact, 3D-printed odor extraction system designed to reduce unpleasant odors
 
 ### Printing
 
+Print either the combined .3mf file, or print each of the individual STL files.
+
+Prototypes were printed with PETG.
+
 ### Assembly
 
 ### Wiring
+Circuit Schematic
+<img width="1530" height="1416" alt="image" src="https://github.com/user-attachments/assets/a5993188-90db-4160-b32c-6f4cb034777f" />
+
 
 ### Usage
 
